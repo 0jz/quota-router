@@ -1,0 +1,8 @@
+{
+  "providers": {
+    "claude":  { "cli": "claude", "headless": ["-p"],   "weekly_limit": null, "unit": "tokens", "reset": "mon 00:00" },
+    "codex":   { "cli": "codex",  "headless": ["exec"], "weekly_limit": null, "unit": "tokens", "reset": "mon 00:00" },
+    "gemini":  { "cli": "gemini", "headless": ["-p"],   "weekly_limit": null, "unit": "requests", "reset": "daily" },
+    "mistral": { "cli": "vibe",   "headless": null,     "weekly_limit": null, "unit": "tokens", "reset": "mon 00:00" }
+  }
+}
