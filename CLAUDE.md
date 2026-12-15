@@ -12,8 +12,8 @@ Providers: Claude Code, Codex, Gemini CLI, Mistral (Vibe CLI / API).
 - Results log: `runs.jsonl` (gitignored).
 
 ## Reuse, don't rebuild
-- CLI invocation: `../proof-router/proof_router/providers.py` (`_call_codex_cli`, `_call_claude_cli`, `_call_generic_cli`). Copy the needed bits, don't import across repos.
-- Claude usage: `C:/Users/nikol/claude-token-tracker` (Node, ~94 lines; hook writes `~/.claude/token-stats.json`). Port the reading logic.
+- CLI invocation: `proof-router/proof_router/providers.py` (sibling local repo) (`_call_codex_cli`, `_call_claude_cli`, `_call_generic_cli`). Copy the needed bits, don't import across repos.
+- Claude usage: `~/claude-token-tracker` (Node, ~94 lines; hook writes `~/.claude/token-stats.json`). Port the reading logic.
 
 ## Known unknowns (resolve Thursday first)
 - What Gemini CLI and Mistral Vibe write to disk. If nothing usable: count usage by wrapping the CLI (router does this anyway).
